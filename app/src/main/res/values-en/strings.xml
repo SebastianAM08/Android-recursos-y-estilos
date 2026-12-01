@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Android 3 - Resources &amp; Styles</string>
+    <string name="menu_titulo">Resources, Styles &amp; Views Exercises (PDF 3)</string>
+
+    <!-- Ej 3 (English) -->
+    <string name="ej3_title">Buttons</string>
+    <string name="ej3_raised">Raised Button</string>
+    <string name="ej3_flat">Flat Button</string>
+    <string name="ej3_normal">NORMAL</string>
+    <string name="ej3_pressed">PRESSED</string>
+    <string name="ej3_disabled">DISABLED</string>
+
+    <!-- Ej 4 (English) -->
+    <string name="ej4_title">Two Activities</string>
+    <string name="ej4_reply_received">Reply Received</string>
+    <string name="ej4_reply_body">This is my reply</string>
+    <string name="ej4_hint_msg">Enter Your Message</string>
+    <string name="ej4_send">SEND</string>
+
+    <!-- Ej 5 (English) -->
+    <string name="ej5_title">Home</string>
+    <string name="ej5_nav_dest">NAVIGATE TO DESTINATION</string>
+    <string name="ej5_nav_action">NAVIGATE WITH ACTION</string>
+    <string name="ej5_home">Home</string>
+
+    <!-- Ej 6 (English) -->
+    <string name="ej6_title">Radio Button Tutorial</string>
+    <string name="ej6_question">What is the world\'s highest mountain?</string>
+    <string name="ej6_opt1">Matterhorn</string>
+    <string name="ej6_opt2">Mount Olympus</string>
+    <string name="ej6_opt3">Mount Everest</string>
+    <string name="ej6_opt4">Mount Fuji</string>
+    <string name="ej6_submit">SUBMIT ANSWER</string>
+
+    <!-- Ej 7 (English) -->
+    <string name="ej7_title">RoomDemo</string>
+    <string name="ej7_product_id">Product ID</string>
+    <string name="ej7_not_assigned">Not assigned</string>
+    <string name="ej7_product_name">Product Name</string>
+    <string name="ej7_product_qty">Product Quantity</string>
+    <string name="ej7_add">ADD</string>
+    <string name="ej7_delete">DELETE</string>
+    <string name="ej7_find">FIND</string>
+</resources>

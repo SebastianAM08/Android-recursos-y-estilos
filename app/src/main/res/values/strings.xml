@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Android 3 - Recursos y Estilos</string>
+    <string name="menu_titulo">Ejercicios de Recursos, Estilos y Vistas (PDF 3)</string>
+
+    <!-- Menú -->
+    <string name="btn_ej1">Ej 1: Landscape design (Responsive)</string>
+    <string name="btn_ej2">Ej 2: ChangeMaker (Responsive)</string>
+    <string name="btn_ej3">Ej 3: Buttons (3 idiomas)</string>
+    <string name="btn_ej4">Ej 4: Two Activities (3 idiomas)</string>
+    <string name="btn_ej5">Ej 5: Home Navigation (3 idiomas)</string>
+    <string name="btn_ej6">Ej 6: Radio Button Tutorial (3 idiomas)</string>
+    <string name="btn_ej7">Ej 7: RoomDemo (3 idiomas)</string>
+    <string name="btn_ej8">Ej 8: CardView App (Estilos)</string>
+    <string name="btn_ej9">Ej 9: Cuadrícula 2x3 con iconos</string>
+    <string name="btn_ej10">Ej 10: Contador de clics</string>
+    <string name="btn_ej11">Ej 11: Activar/Desactivar CheckBox</string>
+    <string name="btn_ej12">Ej 12: Calculadora básica</string>
+    <string name="btn_ej13">Ej 13: Cambiar color de fondo</string>
+    <string name="btn_ej14">Ej 14: Encuesta interactiva</string>
+    <string name="btn_ej15">Ej 15: ViewPager2 vertical (Colores)</string>
+    <string name="btn_ej16">Ej 16: ViewPager2 (3 Imágenes)</string>
+    <string name="btn_ej17">Ej 17: Material Buttons (Estilos)</string>
+
+    <!-- Ej 3 (Español) -->
+    <string name="ej3_title">Botones</string>
+    <string name="ej3_raised">Botón Elevado</string>
+    <string name="ej3_flat">Botón Plano</string>
+    <string name="ej3_normal">NORMAL</string>
+    <string name="ej3_pressed">PRESIONADO</string>
+    <string name="ej3_disabled">DESACTIVADO</string>
+
+    <!-- Ej 4 (Español) -->
+    <string name="ej4_title">Dos Actividades</string>
+    <string name="ej4_reply_received">Respuesta recibida</string>
+    <string name="ej4_reply_body">Esta es mi respuesta</string>
+    <string name="ej4_hint_msg">Escribe tu mensaje</string>
+    <string name="ej4_send">ENVIAR</string>
+
+    <!-- Ej 5 (Español) -->
+    <string name="ej5_title">Inicio</string>
+    <string name="ej5_nav_dest">NAVEGAR AL DESTINO</string>
+    <string name="ej5_nav_action">NAVEGAR CON ACCIÓN</string>
+    <string name="ej5_home">Inicio</string>
+
+    <!-- Ej 6 (Español) -->
+    <string name="ej6_title">Tutorial de Radio Button</string>
+    <string name="ej6_question">¿Cuál es la montaña más alta del mundo?</string>
+    <string name="ej6_opt1">Matterhorn</string>
+    <string name="ej6_opt2">Monte Olimpo</string>
+    <string name="ej6_opt3">Monte Everest</string>
+    <string name="ej6_opt4">Monte Fuji</string>
+    <string name="ej6_submit">ENVIAR RESPUESTA</string>
+
+    <!-- Ej 7 (Español) -->
+    <string name="ej7_title">RoomDemo</string>
+    <string name="ej7_product_id">ID de Producto</string>
+    <string name="ej7_not_assigned">No asignado</string>
+    <string name="ej7_product_name">Nombre del Producto</string>
+    <string name="ej7_product_qty">Cantidad del Producto</string>
+    <string name="ej7_add">AGREGAR</string>
+    <string name="ej7_delete">ELIMINAR</string>
+    <string name="ej7_find">BUSCAR</string>
+</resources>

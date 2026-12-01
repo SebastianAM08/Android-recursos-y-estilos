@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Android3">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".Ej1Activity" android:theme="@style/Theme.Android3.NoActionBar" />
+        <activity android:name=".Ej2Activity" android:theme="@style/Theme.Android3.NoActionBar" />
+        <activity android:name=".Ej3Activity" android:theme="@style/Theme.Android3.NoActionBar" />
+        <activity android:name=".Ej4Activity" android:theme="@style/Theme.Android3.NoActionBar" />
+        <activity android:name=".Ej5Activity" android:theme="@style/Theme.Android3.NoActionBar" />
+        <activity android:name=".Ej6Activity" android:theme="@style/Theme.Android3.NoActionBar" />
+        <activity android:name=".Ej7Activity" android:theme="@style/Theme.Android3.NoActionBar" />
+        <activity android:name=".Ej8Activity" android:theme="@style/Theme.Android3.NoActionBar" />
+        <activity android:name=".Ej9Activity" android:theme="@style/Theme.Android3.NoActionBar" />
+        <activity android:name=".Ej10Activity" />
+        <activity android:name=".Ej11Activity" />
+        <activity android:name=".Ej12Activity" />
+        <activity android:name=".Ej13Activity" />
+        <activity android:name=".Ej14Activity" />
+        <activity android:name=".Ej15Activity" />
+        <activity android:name=".Ej16Activity" />
+        <activity android:name=".Ej17Activity" android:theme="@style/Theme.Android3.NoActionBar" />
+    </application>
+
+</manifest>

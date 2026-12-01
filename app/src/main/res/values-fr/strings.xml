@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Android 3 - Ressources et Styles</string>
+    <string name="menu_titulo">Exercices de Ressources et Styles (PDF 3)</string>
+
+    <!-- Ej 3 (Français) -->
+    <string name="ej3_title">Boutons</string>
+    <string name="ej3_raised">Bouton Élevé</string>
+    <string name="ej3_flat">Bouton Plat</string>
+    <string name="ej3_normal">NORMAL</string>
+    <string name="ej3_pressed">APPUYÉ</string>
+    <string name="ej3_disabled">DÉSACTIVÉ</string>
+
+    <!-- Ej 4 (Français) -->
+    <string name="ej4_title">Deux Activités</string>
+    <string name="ej4_reply_received">Réponse reçue</string>
+    <string name="ej4_reply_body">Voici ma réponse</string>
+    <string name="ej4_hint_msg">Entrez votre message</string>
+    <string name="ej4_send">ENVOYER</string>
+
+    <!-- Ej 5 (Français) -->
+    <string name="ej5_title">Accueil</string>
+    <string name="ej5_nav_dest">NAVIGUER VERS LA DESTINATION</string>
+    <string name="ej5_nav_action">NAVIGUER AVEC ACTION</string>
+    <string name="ej5_home">Accueil</string>
+
+    <!-- Ej 6 (Français) -->
+    <string name="ej6_title">Tutoriel Bouton Radio</string>
+    <string name="ej6_question">Quelle est la plus haute montagne du monde ?</string>
+    <string name="ej6_opt1">Cervin</string>
+    <string name="ej6_opt2">Mont Olympe</string>
+    <string name="ej6_opt3">Mont Everest</string>
+    <string name="ej6_opt4">Mont Fuji</string>
+    <string name="ej6_submit">ENVOYER LA RÉPONSE</string>
+
+    <!-- Ej 7 (Français) -->
+    <string name="ej7_title">RoomDemo</string>
+    <string name="ej7_product_id">ID du produit</string>
+    <string name="ej7_not_assigned">Non attribué</string>
+    <string name="ej7_product_name">Nom du produit</string>
+    <string name="ej7_product_qty">Quantité du produit</string>
+    <string name="ej7_add">AJOUTER</string>
+    <string name="ej7_delete">SUPPRIMER</string>
+    <string name="ej7_find">RECHERCHER</string>
+</resources>

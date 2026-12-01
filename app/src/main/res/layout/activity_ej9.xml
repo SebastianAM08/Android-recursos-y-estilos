@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GridLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:columnCount="2"
+    android:rowCount="3">
+
+    <FrameLayout android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:background="@color/tile_lime">
+        <ImageView android:layout_width="64dp" android:layout_height="64dp" android:layout_gravity="center" android:contentDescription="Personas" android:src="@drawable/ic_people" />
+    </FrameLayout>
+
+    <FrameLayout android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:background="@color/tile_blue">
+        <ImageView android:layout_width="64dp" android:layout_height="64dp" android:layout_gravity="center" android:contentDescription="Carrito" android:src="@drawable/ic_cart" />
+    </FrameLayout>
+
+    <FrameLayout android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:background="@color/tile_orange">
+        <ImageView android:layout_width="64dp" android:layout_height="64dp" android:layout_gravity="center" android:contentDescription="Alcancía" android:src="@drawable/ic_piggy" />
+    </FrameLayout>
+
+    <FrameLayout android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:background="@color/tile_red">
+        <ImageView android:layout_width="64dp" android:layout_height="64dp" android:layout_gravity="center" android:contentDescription="Calendario" android:src="@drawable/ic_calendar" />
+    </FrameLayout>
+
+    <FrameLayout android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:background="@color/tile_navy">
+        <ImageView android:layout_width="64dp" android:layout_height="64dp" android:layout_gravity="center" android:contentDescription="Tareas" android:src="@drawable/ic_tasks" />
+    </FrameLayout>
+
+    <FrameLayout android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:background="@color/tile_gray">
+        <ImageView android:layout_width="64dp" android:layout_height="64dp" android:layout_gravity="center" android:contentDescription="Herramientas" android:src="@drawable/ic_wrench" />
+    </FrameLayout>
+</GridLayout>

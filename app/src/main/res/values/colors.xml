@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#2E7D32</color>
+    <color name="primary_dark">#1B5E20</color>
+    <color name="green_gfg">#2E7D32</color>
+    <color name="green_btn">#4CAF50</color>
+    <color name="green_btn_pressed">#388E3C</color>
+    <color name="teal_bar">#00897B</color>
+    <color name="aqua_bar">#26A69A</color>
+    <color name="purple_bar">#6200EE</color>
+    <color name="indigo_bar">#3F51B5</color>
+    <color name="cyan_card">#00FFFF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray_disabled">#BDBDBD</color>
+    <color name="tile_lime">#8BC34A</color>
+    <color name="tile_blue">#2196F3</color>
+    <color name="tile_orange">#FF9800</color>
+    <color name="tile_red">#F44336</color>
+    <color name="tile_navy">#1A237E</color>
+    <color name="tile_gray">#607D8B</color>
+</resources>
